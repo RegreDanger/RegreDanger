@@ -15,6 +15,7 @@ jobs:
       - name: generate github stats card
         uses: LuciNyan/pixel-profile/action@main
         with:
+          github_token: ${{ secrets.PIXEL_PROFILE_TOKEN }}
           outputs: |
             dist/github-stats?username=RegreDanger&include_all_commits=true&background=radial-gradient%28circle+closest-corner+at+82%25+47%25%2C+%23ff9e7aff+0%25%2C+%23d84a4aff+14%25%2C+%232a0a12ff+75%25%29&color=%23ff4655ff&avatar_border=true
 
@@ -24,7 +25,7 @@ jobs:
           target_branch: output
           build_dir: dist
         env:
-          GITHUB_TOKEN: ${{ secrets.PIXEL_PROFILE_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
 # Then use the pre-rendered cards in README.md:
 # <img alt="RegreDanger's github stats" src="https://raw.githubusercontent.com/RegreDanger/RegreDanger/output/github-stats.png" />
