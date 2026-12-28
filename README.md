@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RegreDanger/RegreDanger/refs/heads/output/github-stats.png">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RegreDanger/RegreDanger/refs/heads/output/github-stats-dark.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RegreDanger/RegreDanger/refs/heads/output/github-stats.png">
   <img alt="RegreDanger's github stats" src="https://raw.githubusercontent.com/RegreDanger/RegreDanger/output/github-stats.png" />
 </picture>
 
